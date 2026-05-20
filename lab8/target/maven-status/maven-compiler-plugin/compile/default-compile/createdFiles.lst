@@ -1,0 +1,9 @@
+by\iba\model\ListService.class
+by\iba\model\Person.class
+by\iba\servlet\GroupListServlet.class
+by\iba\servlet\LoginServlet.class
+by\iba\model\Faculty.class
+by\iba\servlet\LabServlet.class
+by\iba\model\DatabaseService.class
+by\iba\model\Group.class
+by\iba\servlet\FacultyGroupServlet.class
